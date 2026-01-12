@@ -4,8 +4,22 @@
 
 int main(int argc, char** argv)
 {
-	std::cout << "Hello World" << std::endl;
-	std::cout << "Version " << MAIN_VERSION_MAJOR << "." << MAIN_VERSION_MINOR
-			  << std::endl;
+	int doTillNumber{100};
+
+	for (int i = 0; i < doTillNumber; i++) {
+		if (i % 15 == 0) {
+			std::cout << "FizzBuzz, ";
+		} else if (i % 3 == 0) {
+			std::cout << "Fizz, ";
+		} else if (i % 5 == 0) {
+			std::cout << "Buzz, ";
+		} else {
+			std::cout << i << ", ";
+		}
+		if (i % 5 == 0) {
+			std::cout << '\n';
+		}
+	}
+
 	return 0;
 }
