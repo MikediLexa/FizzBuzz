@@ -4,11 +4,11 @@
 
 int main(int argc, char** argv)
 {
-	int doTillNumber{100};
+	int doTillNumber{101};
 
-	for (int i = 0; i < doTillNumber; i++) {
+	for (int i = 1; i < doTillNumber; i++) {
 		if (i % 15 == 0) {
-			std::cout << "FizzBuzz, ";
+			std::cout << "FiBu, ";
 		} else if (i % 3 == 0) {
 			std::cout << "Fizz, ";
 		} else if (i % 5 == 0) {
@@ -16,8 +16,12 @@ int main(int argc, char** argv)
 		} else {
 			std::cout << i << ", ";
 		}
-		if (i % 5 == 0) {
+
+		if (i % 10 == 0) {
 			std::cout << '\n';
+		} else {
+
+			std::cout << '\t';
 		}
 	}
 
